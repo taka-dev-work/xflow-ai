@@ -1,0 +1,14 @@
+---
+# Xウォッチアカウントリスト
+# Grok APIでツイートを取得する対象アカウント
+accounts:
+  - handle: "@OpenAI"
+    label: "OpenAI公式"
+  - handle: "@AnthropicAI"
+    label: "Anthropic公式"
+  - handle: "@sama"
+    label: "Sam Altman"
+  - handle: "@elonmusk"
+    label: "Elon Musk"
+  - handle: "@levie"
+    label: "Aaron Levie (AI/EC)"

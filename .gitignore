@@ -1,0 +1,23 @@
+# 環境変数・シークレット（絶対にコミットしない）
+.env
+.env.local
+# .env.example は共有用なのでコミット対象
+.env.!(example)
+
+# 一時ファイル
+tmp/
+
+# ログ
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+venv/
+.venv/
+*.egg-info/
+
+# macOS
+.DS_Store

@@ -1,0 +1,15 @@
+---
+# 情報収集ソースリスト
+# type: youtube | pdf | web
+sources:
+  - type: youtube
+    url: https://www.youtube.com/watch?v=example1
+    label: "AI最新動向レポート"
+
+  - type: web
+    url: https://techcrunch.com/category/artificial-intelligence/
+    label: "TechCrunch AI"
+
+  - type: web
+    url: https://www.itmedia.co.jp/aiplus/
+    label: "ITmedia AI+"
