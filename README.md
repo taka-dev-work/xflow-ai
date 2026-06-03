@@ -1,4 +1,18 @@
 # xflow-ai
+Open-source framework for building reliable AI-assisted development workflows.
+xflow-ai helps developers design, manage, and automate human-AI collaboration patterns using modern coding agents.
+
+## Why xflow-ai?
+
+AI coding agents are becoming powerful, but developers face new challenges:
+
+- Context management
+- Prompt consistency
+- Code review reliability
+- Agent coordination
+- Workflow automation
+
+xflow-ai provides reusable patterns and tools to solve these problems.
 
 Grok を使った **X（旧Twitter）投稿全自動化パイプライン**。
 情報収集・分析・投稿案生成・画像生成・Notion保存を毎日 AM 7:00 に自動実行します。
